@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://Ryoya_SATO.github.io/sitemap.xml
+Sitemap: https://ryoya1012.github.io/sitemap.xml
